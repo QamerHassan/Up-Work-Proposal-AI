@@ -1,7 +1,7 @@
-﻿# Upwork Proposal AI
+# Upwork Proposal AI
 
 <p align="center">
-  <img src="output/diagrams/architecture_blueprint.png" alt="Upwork Proposal AI architecture" width="900" />
+  <img src="assets/upwork-proposal-ai-banner.png" alt="Upwork Proposal AI - Premium AI Proposal Studio" width="100%" />
 </p>
 
 <p align="center"><strong>A local-first proposal studio for thoughtful, evidence-based freelance proposals.</strong></p>
@@ -95,6 +95,7 @@ database/               SQLite schema and data access
 modules/                Generation, retrieval, validation, export, and evaluation
 training/               Dataset preparation and fine-tuning scripts
 data/                   Sample proposal dataset
+assets/                 README hero banner and project assets
 output/diagrams/        Architecture and workflow illustrations
 tests/                  Automated test suite
 ```
