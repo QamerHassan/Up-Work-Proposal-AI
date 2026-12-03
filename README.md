@@ -1,7 +1,7 @@
 # Upwork Proposal AI
 
 <p align="center">
-  <img src="assets/upwork-proposal-ai-banner.png" alt="Upwork Proposal AI - Premium AI Proposal Studio" width="100%">
+  <img src="assets/upwork-proposal-ai-banner.png" alt="Upwork Proposal AI Luxury Banner" width="100%">
 </p>
 
 <p align="center">
@@ -45,7 +45,7 @@ The goal is simple: help freelancers create personalized, professional, and evid
 6. Export your final proposal as a DOCX or PDF document.
 
 <p align="center">
-  <img src="assets/project_workflow_diagram.png" alt="Upwork Proposal AI - Proposal Generation Workflow" width="850">
+  <img src="assets/project_workflow_diagram.png" alt="Upwork Proposal AI Generation Workflow" width="100%">
 </p>
 
 ## Technology Stack
@@ -77,26 +77,11 @@ Up-Work-Proposal-AI/
 │   └── project_workflow_diagram.png
 │
 ├── database/
-│   └── SQLite database files
-│
 ├── modules/
-│   ├── generation/
-│   ├── retrieval/
-│   ├── validation/
-│   ├── export/
-│   └── evaluation/
-│
 ├── training/
-│   ├── prepare_dataset.py
-│   └── train_model.py
-│
 ├── data/
-│   └── Sample proposal dataset
-│
 ├── tests/
-│
 └── output/
-    └── diagrams/
 ```
 
 ## Getting Started
