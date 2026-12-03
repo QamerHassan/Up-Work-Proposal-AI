@@ -1,59 +1,169 @@
 # Upwork Proposal AI
 
 <p align="center">
-  <img src="assets/upwork-proposal-ai-banner.png" alt="Upwork Proposal AI - Premium AI Proposal Studio" width="100%" />
+  <img src="assets/upwork-proposal-ai-banner.png" alt="Upwork Proposal AI - Premium AI Proposal Studio" width="100%">
 </p>
-
-<p align="center"><strong>A local-first proposal studio for thoughtful, evidence-based freelance proposals.</strong></p>
 
 <p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="Streamlit" src="https://img.shields.io/badge/UI-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
-  <img alt="License" src="https://img.shields.io/badge/License-MIT-gold?style=flat-square">
+  <strong>A local-first proposal studio for thoughtful, evidence-based freelance proposals.</strong>
 </p>
 
-Turn a job post into a tailored proposal using your real experience, approved examples, and preferred voice. The app combines a Streamlit interface with a modular AI backend, local SQLite profile and proposal storage, retrieval over approved examples, and polished document exports.
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="Streamlit" src="https://img.shields.io/badge/UI-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white">
+  <img alt="License" src="https://img.shields.io/badge/License-MIT-gold?style=for-the-badge">
+</p>
+
+---
+
+## Overview
+
+Turn a job post into a tailored proposal using your real experience, approved examples, and preferred voice.
+
+Upwork Proposal AI combines a Streamlit interface with a modular AI backend, local SQLite profile and proposal storage, retrieval over approved examples, and polished document exports.
+
+The goal is simple: help freelancers create personalized, professional, and evidence-based proposals instead of generic AI-generated responses.
 
 ## Highlights
 
-- **Grounded proposal drafting** analyzes the job description and uses skills, projects, and achievements from your profile.
-- **Multiple generation options** include a built-in offline mode, Ollama, OpenAI-compatible APIs, and Hugging Face models.
-- **Approved-example retrieval** brings relevant, approved proposals into generation while excluding rejected or unapproved entries.
-- **DOCX and PDF exports** create shareable proposal documents.
-- **Dataset and model studio** imports examples, prepares training splits, supports LoRA fine-tuning workflows, and compares model output.
-- **Guardrails** are designed to avoid invented credentials, unsupported metrics, generic openings, and false promises.
+- **Grounded Proposal Drafting:** Analyzes job descriptions and uses verified skills, projects, and achievements from your profile.
+- **Multiple AI Generation Options:** Supports built-in offline mode, Ollama, OpenAI-compatible APIs, and Hugging Face models.
+- **Approved Example Retrieval:** Retrieves relevant approved proposals while excluding rejected or unapproved entries.
+- **DOCX and PDF Exports:** Generates professional, shareable proposal documents.
+- **Dataset Studio:** Imports proposal examples and prepares training datasets.
+- **Model Studio:** Supports LoRA fine-tuning workflows and model-output comparisons.
+- **AI Guardrails:** Helps prevent invented credentials, unsupported metrics, generic openings, and false promises.
+- **Local-First Storage:** Stores profile and proposal records in a local SQLite database.
 
-## Get started
+## How It Works
+
+1. Add your verified skills, project history, and achievements to your profile.
+2. Paste an Upwork job description.
+3. Choose your preferred tone and proposal length.
+4. Generate a personalized proposal using your profile and relevant approved examples.
+5. Review and refine the generated draft.
+6. Export your final proposal as a DOCX or PDF document.
+
+<p align="center">
+  <img src="assets/project_workflow_diagram.png" alt="Upwork Proposal AI - Proposal Generation Workflow" width="850">
+</p>
+
+## Technology Stack
+
+| Component | Technology |
+|---|---|
+| Programming Language | Python |
+| Frontend Interface | Streamlit |
+| Database | SQLite |
+| AI Integration | OpenAI-compatible APIs |
+| Local AI Models | Ollama |
+| Model Ecosystem | Hugging Face |
+| Fine-Tuning | LoRA |
+| Document Export | DOCX and PDF |
+| Testing | Pytest |
+
+## Project Structure
+
+```text
+Up-Work-Proposal-AI/
+│
+├── app.py
+├── config.py
+├── README.md
+├── requirements.txt
+│
+├── assets/
+│   ├── upwork-proposal-ai-banner.png
+│   └── project_workflow_diagram.png
+│
+├── database/
+│   └── SQLite database files
+│
+├── modules/
+│   ├── generation/
+│   ├── retrieval/
+│   ├── validation/
+│   ├── export/
+│   └── evaluation/
+│
+├── training/
+│   ├── prepare_dataset.py
+│   └── train_model.py
+│
+├── data/
+│   └── Sample proposal dataset
+│
+├── tests/
+│
+└── output/
+    └── diagrams/
+```
+
+## Getting Started
 
 ### Requirements
 
 - Python 3.10 or newer
+- Git
 - Windows, macOS, or Linux
 
-### Install and run
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/QamerHassan/Up-Work-Proposal-AI.git
+```
+
+### 2. Navigate to the Project
+
+```bash
 cd Up-Work-Proposal-AI
+```
+
+### 3. Create a Virtual Environment
+
+```bash
 python -m venv .venv
 ```
 
-Activate the environment, then install and launch:
+### 4. Activate the Environment
+
+**Windows PowerShell:**
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+**macOS / Linux:**
 
 ```bash
-# Windows PowerShell
-.venv\Scripts\Activate.ps1
+source .venv/bin/activate
+```
 
-# macOS / Linux: source .venv/bin/activate
+### 5. Install Dependencies
+
+```bash
 pip install -r requirements.txt
+```
+
+### 6. Launch the Application
+
+```bash
 streamlit run app.py
 ```
 
-Open the local URL printed by Streamlit (usually `http://localhost:8501`). The offline generator is the default and needs no API key.
+Open the local URL provided by Streamlit, usually:
 
-## Configure an AI provider
+```text
+http://localhost:8501
+```
 
-For API-based generation, copy `.env.example` to `.env` and set the provider and credentials:
+The built-in offline generator is available without an API key.
+
+## AI Provider Configuration
+
+For API-based generation, copy `.env.example` to `.env` and configure your provider credentials.
+
+Example:
 
 ```env
 AI_PROVIDER=openai_compatible
@@ -62,56 +172,58 @@ OPENAI_BASE_URL=https://api.openai.com/v1
 OPENAI_MODEL=gpt-4o-mini
 ```
 
-Ollama and other OpenAI-compatible endpoints can be configured in the app or environment. Keep `.env` private; it is excluded from Git.
+You can also configure Ollama and other OpenAI-compatible endpoints.
 
-## How it works
+**Security:** Never upload your `.env` file or expose API keys in your GitHub repository.
 
-1. Add your verified skills, project history, and achievements to your profile.
-2. Paste a job description and choose a tone and proposal length.
-3. Review the generated draft, make it your own, and export it.
-4. Optionally import prior examples and approve the ones suitable for retrieval or training.
+## Fine-Tuning Workflow
 
-<p align="center">
-  <img src="output/diagrams/project_workflow_diagram.png" alt="Proposal generation workflow" width="850" />
-</p>
+The Model Studio can prepare ChatML datasets from approved proposal examples.
 
-## Fine-tuning workflow
-
-The Model Studio can prepare ChatML datasets from approved examples. You can also use the command-line workflow:
+The command-line workflow includes:
 
 ```bash
 python training/prepare_dataset.py
 python training/train_model.py --epochs 3 --batch-size 2
 ```
 
-Training requires the optional machine-learning packages and suitable hardware. See the in-app Model Studio for the Colab workflow and hardware guidance. Generated datasets and local model weights are machine-specific and are not committed.
+Training requires optional machine-learning dependencies and suitable hardware.
 
-## Project layout
+Generated datasets and local model weights are machine-specific and should not be committed to Git.
 
-```text
-app.py                  Streamlit application
-config.py               Configuration and paths
-database/               SQLite schema and data access
-modules/                Generation, retrieval, validation, export, and evaluation
-training/               Dataset preparation and fine-tuning scripts
-data/                   Sample proposal dataset
-assets/                 README hero banner and project assets
-output/diagrams/        Architecture and workflow illustrations
-tests/                  Automated test suite
-```
+## Testing
 
-## Development
-
-Install dependencies with `pip install -r requirements.txt`. Run the test suite with:
+Run the automated test suite:
 
 ```bash
 python -m pytest tests/ -v
 ```
 
-## Privacy notes
+## Privacy and Security
 
-Profile and proposal records are stored in a local SQLite database. API-based generation sends the relevant prompt and context to the provider you configure. Review provider policies before using sensitive information. Credentials, local databases, generated documents, caches, and training outputs are excluded from version control.
+- Profile and proposal records are stored in a local SQLite database.
+- API-based generation sends relevant prompts and context to the configured AI provider.
+- API credentials should be stored in environment variables.
+- Local databases, generated documents, caches, and training outputs should remain excluded from version control.
+- Review your AI provider's privacy policies before sending sensitive information.
+
+## Future Improvements
+
+- Enhanced AI proposal personalization.
+- Improved proposal quality evaluation.
+- Additional AI model integrations.
+- More export templates.
+- Advanced freelancer profile management.
+- Further optimization of retrieval and generation workflows.
+
+## License
+
+This project is licensed under the MIT License.
 
 ---
 
-<p align="center">Made with ❤️ by Qamer Hassan</p>
+<p align="center">
+  <strong>Upwork Proposal AI</strong>
+  <br>
+  Built with ❤️ by <strong>Qamer Hassan</strong>
+</p>
