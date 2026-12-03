@@ -1,0 +1,9 @@
+{
+    "python.defaultInterpreterPath": "C:\\Users\\Qamer Hassan\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "python.analysis.pythonPath": "C:\\Users\\Qamer Hassan\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "python.analysis.extraPaths": [
+        "C:\\Users\\Qamer Hassan\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages",
+        "f:\\Users\\Qamer Hassan\\upwork-proposal-ai"
+    ],
+    "python.analysis.typeCheckingMode": "off"
+}

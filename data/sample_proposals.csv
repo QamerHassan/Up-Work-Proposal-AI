@@ -1,0 +1,94 @@
+job_id,category,job_description,relevant_experience,good_proposal
+JOB-001,Python,"Looking for an experienced Python developer to build a robust web scraper that extracts product pricing, availability, and seller info from an e-commerce site and saves it to a PostgreSQL database on an hourly cron schedule. Must handle rate limits and dynamic JS content.","Python data pipelines with Playwright, Scrapy, and PostgreSQL.","Hi,
+
+I can help you build an hourly data pipeline to reliably extract product pricing and availability into PostgreSQL while handling rate limits and dynamic JS content.
+
+For your pipeline architecture, my proposed approach is:
+1. Use Playwright with automated session handling to render dynamic JS content without triggering anti-bot hurdles.
+2. Implement queue-based rate limiting with Redis/Celery to guarantee stability during scheduled runs.
+3. Apply idempotent database upserts so duplicate records are seamlessly updated rather than inserted twice.
+
+Do the target product pages require CAPTCHA handling or authenticated session cookies?
+
+Best regards,
+Qamer"
+JOB-002,AI / Machine Learning,"Need an AI engineer to integrate OpenAI and LangChain with our existing FastAPI backend. The goal is to build an internal knowledge-base question-answering assistant over our technical PDFs and support docs. Fast response time and hallucination prevention are essential.","Production RAG pipelines using LangChain, OpenAI embeddings, and pgvector.","Hi,
+
+I can help you build your internal document Q&A assistant using FastAPI and OpenAI, focusing on low latency and strict anti-hallucination guardrails.
+
+For your FastAPI service, my proposed approach is:
+1. Document Parsing & Chunking: Structure documents using markdown-aware headers and tables so context is preserved accurately.
+2. Embedding & Vector Retrieval: Index into ChromaDB or pgvector with strict similarity thresholds.
+3. Prompt Engineering & Citations: Instruct the model to cite exact source sections and state 'Information not found' when unsure, eliminating hallucinations.
+4. Asynchronous FastAPI Endpoints: Stream responses token-by-token for immediate user responsiveness.
+
+Are your technical documents already OCR-processed, or will the backend need to handle scanned PDFs?
+
+Best regards,
+Qamer"
+JOB-003,Web Development,"We need a full-stack developer to build a clean Streamlit dashboard connecting to our company REST APIs and SQLite/Postgres database. It needs interactive charts, CSV export, and role-based views.","Full-stack developer building interactive data applications with custom styling.","Hi,
+
+I can help you build a clean, responsive Streamlit dashboard with interactive charts, seamless database connectivity, and data export capabilities.
+
+My proposed approach for your project:
+1. Clean UI Architecture: Organize the app into intuitive modular pages with a modern dark/light theme and custom styling tokens.
+2. Efficient Data Caching: Leverage st.cache_data and connection pooling to ensure instantaneous filtering and responsive chart updates.
+3. Robust Export & Security: Implement one-click CSV/Excel downloads and environment-based credential handling.
+
+Could you share a sample response from your REST API or the expected chart types?
+
+Best regards,
+Qamer"
+JOB-004,SQL / Database,"Need a database specialist to optimize several slow SQL queries in our PostgreSQL database. Some reporting queries take 40+ seconds. Need index optimization, query refactoring, and execution plan analysis.","PostgreSQL performance tuning, EXPLAIN ANALYZE, and indexing strategies.","Hi,
+
+Slow reporting queries are almost always caused by missing composite indexes, sequential table scans, or unoptimized subqueries in JOIN clauses.
+
+My diagnostic and optimization approach for your queries:
+1. Run EXPLAIN (ANALYZE, BUFFERS) on your slowest queries to pinpoint exact disk and memory bottlenecks.
+2. Optimize execution plans: Refactor costly JOINs and replace wildcard scans with index-friendly predicates.
+3. Review schema indexing: Implement covering indexes, partial B-trees where applicable, and tune work_mem settings if needed.
+
+Can you share the EXPLAIN output or the query structure for one of the slowest reports?
+
+Best regards,
+Qamer"
+JOB-005,Automation & Scraping,"Looking for an automation script in Python to automate downloading invoice attachments from Gmail, extracting structured fields (vendor, invoice date, total amount, line items), and logging them into Google Sheets or an Excel file.","Python automation, Google Workspace APIs, and PDF data extraction.","Hi,
+
+Automating invoice ingestion from Gmail directly into structured spreadsheets eliminates hours of manual data entry.
+
+My proposed architecture for this pipeline:
+1. Gmail Ingestion: Query unread emails matching invoice labels and securely download attachments via OAuth2.
+2. Data Extraction: Parse PDF text using pdfplumber to accurately extract invoice numbers, dates, totals, and line items.
+3. Validation & Sync: Validate extracted amounts and append rows into Google Sheets or Excel, tagging processed emails so duplicates are avoided.
+
+Are your invoices standard text-based PDFs or do they include image-only scans requiring OCR?
+
+Best regards,
+Qamer"
+JOB-006,Web Development,"WordPress Website Designer Needed to design 2 WordPress websites for an online magazine. The sites should be fast loading, lightweight, and visually appealing. Prefer a simple, easy-to-manage theme rather than heavy Elementor. The goal is clean, user-friendly websites practical for ongoing content updates and editorial maintenance.","WordPress designer specializing in lightweight Gutenberg block themes and clean editorial workflows.","Hi,
+
+I can help you build 2 fast-loading, visually engaging WordPress websites for your online magazine using a lightweight, easy-to-manage theme rather than heavy page builders.
+
+My proposed approach for your 2 magazine sites:
+1. Lightweight Block Architecture: Build with a clean, high-performance base theme (like GeneratePress or Kadence with native Gutenberg block patterns) — zero heavy Elementor scripts or plugin bloat.
+2. Magazine-Optimized Layouts: Design eye-catching featured story grids, category sections, reader-friendly typography, and responsive mobile styling.
+3. Editorial Workflow: Configure reusable block templates for authors, automatic WebP image compression, and server-level caching for fast page loads.
+
+Do you already have hosting in place, or any preferred design examples or color palettes for the magazine branding?
+
+Best regards,
+Qamer"
+JOB-007,Full Stack,"Looking for a Full Stack Developer (React/Next.js, Node/Express, PostgreSQL) to build a web application with authentication and testing.","Full stack engineer specializing in Next.js, Node/Express, and PostgreSQL architectures.","Hi,
+
+I can help you build your full-stack web application with Next.js, Node/Express, and PostgreSQL, focusing on a clean architecture, robust authentication, and comprehensive test coverage.
+
+For your application architecture, my proposed approach is:
+1. Next.js App Router for server-rendered UI and fast, responsive page loads.
+2. Node.js / Express API with modular controllers, input validation, and JWT authentication with refresh token rotation.
+3. PostgreSQL relational schema with parameterized queries, connection pooling, and automated database migrations.
+4. Comprehensive automated testing using Jest for unit logic and Supertest for API integration endpoints.
+
+Could you share if you have existing wireframes or API specifications defined?
+
+Best regards,
+Qamer"
